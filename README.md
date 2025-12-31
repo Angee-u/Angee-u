@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Angelo 👋
 
-<!--
-**Angee-u/Angee-u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudando aquilo que gosto, atualmente focado em **desenvolvimento back-end com Java**.  
+Tenho interesse em sistemas e segurança da informação, que estudo de forma complementar.
 
-Here are some ideas to get you started:
+Aqui compartilho meus projetos e estudos em programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# Hi, I'm Angelo 👋
+
+Studying what I enjoy, currently focused on **back-end development with Java**.  
+I’m also interested in systems and information security, which I study as complementary topics.
+
+Here I share my programming projects and studies.
